@@ -1,0 +1,42 @@
+2026-01-08 05:52:55,500 - __main__ - INFO - Query: How do tigers hunt in prides?
+2026-01-08 05:52:55,505 - __main__ - INFO - 
+Retrieved Docs:
+2026-01-08 05:52:55,511 - __main__ - INFO - - Lions live in groups called prides, which usually consist of several females, their cubs, and a few males.
+2026-01-08 05:52:55,515 - __main__ - INFO - - Lions are apex predators but often rely on teamwork to hunt large prey like zebras and buffalo.
+2026-01-08 05:52:55,520 - __main__ - INFO - - Male lions are known for their distinctive manes, which protect them during fights.
+2026-01-08 05:52:55,524 - __main__ - INFO - - Lions are large carnivorous mammals that belong to the Felidae family.
+2026-01-08 05:52:55,528 - __main__ - INFO - 
+Metrics:
+2026-01-08 05:52:55,531 - __main__ - INFO - Average similarity: 0.645
+2026-01-08 05:52:55,535 - __main__ - INFO - Query term coverage: 1.0
+2026-01-08 05:52:55,539 - __main__ - INFO - Document agreement: 0.666
+2026-01-08 05:52:55,542 - __main__ - INFO - 
+CRAG Decision: STATE B — RE-QUERY
+2026-01-08 05:54:17,007 - __main__ - INFO - Query: How do cars drive?
+2026-01-08 05:54:17,011 - __main__ - INFO - 
+Retrieved Docs:
+2026-01-08 05:54:17,015 - __main__ - INFO - - Lions communicate through vocalizations like roars, which can be heard up to 8 kilometers away.
+2026-01-08 05:54:17,017 - __main__ - INFO - - Lions are large carnivorous mammals that belong to the Felidae family.
+2026-01-08 05:54:17,020 - __main__ - INFO - - Lions live in groups called prides, which usually consist of several females, their cubs, and a few males.
+2026-01-08 05:54:17,026 - __main__ - INFO - - Lions are apex predators but often rely on teamwork to hunt large prey like zebras and buffalo.
+2026-01-08 05:54:17,030 - __main__ - INFO - 
+Metrics:
+2026-01-08 05:54:17,033 - __main__ - INFO - Average similarity: 0.106
+2026-01-08 05:54:17,036 - __main__ - INFO - Query term coverage: 0.0
+2026-01-08 05:54:17,039 - __main__ - INFO - Document agreement: 0.587
+2026-01-08 05:54:17,042 - __main__ - INFO - 
+CRAG Decision: STATE C — EXPAND
+2026-01-08 05:55:09,881 - __main__ - INFO - Query: How do lions hunt in prides?
+2026-01-08 05:55:09,886 - __main__ - INFO - 
+Retrieved Docs:
+2026-01-08 05:55:09,891 - __main__ - INFO - - Lions live in groups called prides, which usually consist of several females, their cubs, and a few males.
+2026-01-08 05:55:09,894 - __main__ - INFO - - Lions are apex predators but often rely on teamwork to hunt large prey like zebras and buffalo.
+2026-01-08 05:55:09,901 - __main__ - INFO - - Male lions are known for their distinctive manes, which protect them during fights.
+2026-01-08 05:55:09,904 - __main__ - INFO - - Lions are large carnivorous mammals that belong to the Felidae family.
+2026-01-08 05:55:09,908 - __main__ - INFO - 
+Metrics:
+2026-01-08 05:55:09,912 - __main__ - INFO - Average similarity: 0.645
+2026-01-08 05:55:09,919 - __main__ - INFO - Query term coverage: 1.0
+2026-01-08 05:55:09,923 - __main__ - INFO - Document agreement: 0.666
+2026-01-08 05:55:09,927 - __main__ - INFO - 
+CRAG Decision: STATE B — RE-QUERY
