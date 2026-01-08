@@ -17,9 +17,7 @@ model = SentenceTransformer("all-MiniLM-L6-v2")
 def embed(texts):
     return model.encode(texts, normalize_embeddings=True)
 
-# -----------------------------
-# Retrieval Function
-# -----------------------------
+
 def retrieve(query,documents,index, k=4):
     query_emb = embed([query])
     scores, indices = index.search(query_emb, k)
