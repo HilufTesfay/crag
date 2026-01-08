@@ -40,3 +40,23 @@ Metrics:
 2026-01-08 05:55:09,923 - __main__ - INFO - Document agreement: 0.666
 2026-01-08 05:55:09,927 - __main__ - INFO - 
 CRAG Decision: STATE B — RE-QUERY
+2026-01-08 09:35:39,335 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2026-01-08 09:35:39,336 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2026-01-08 09:36:12,935 - src.rag - INFO - embeding documents
+2026-01-08 09:36:17,868 - src.rag - INFO - Retriving from documents
+2026-01-08 09:36:17,871 - src.rag - INFO - embeding documents
+2026-01-08 09:36:20,596 - src.rag - INFO - embeding documents
+2026-01-08 09:36:25,478 - __main__ - INFO - Query: How do lions hunt in prides?
+2026-01-08 09:36:25,481 - __main__ - INFO - 
+Retrieved Docs:
+2026-01-08 09:36:25,482 - __main__ - INFO - - Lions live in groups called prides, which usually consist of several females, their cubs, and a few males.
+2026-01-08 09:36:25,484 - __main__ - INFO - - Lions are apex predators but often rely on teamwork to hunt large prey like zebras and buffalo.
+2026-01-08 09:36:25,486 - __main__ - INFO - - Male lions are known for their distinctive manes, which protect them during fights.
+2026-01-08 09:36:25,487 - __main__ - INFO - - Lions are large carnivorous mammals that belong to the Felidae family.
+2026-01-08 09:36:25,489 - __main__ - INFO - 
+Metrics:
+2026-01-08 09:36:25,490 - __main__ - INFO - Average similarity: 0.645
+2026-01-08 09:36:25,491 - __main__ - INFO - Query term coverage: 1.0
+2026-01-08 09:36:25,493 - __main__ - INFO - Document agreement: 0.666
+2026-01-08 09:36:25,494 - __main__ - INFO - 
+CRAG Decision: STATE B — RE-QUERY

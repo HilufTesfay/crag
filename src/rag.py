@@ -1,10 +1,15 @@
 import faiss
 import numpy as np
 import nltk
+import logging
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
+from utils.logger import setup_logging
+
+setup_logging("main")
+logger=logging.getLogger(__name__)
 
 nltk.download("punkt")
 nltk.download("stopwords")
@@ -15,10 +20,12 @@ model = SentenceTransformer("all-MiniLM-L6-v2")
 
 
 def embed(texts):
+    logger.info("embeding documents")
     return model.encode(texts, normalize_embeddings=True)
 
 
 def retrieve(query,documents,index, k=4):
+    logger.info("Retriving from documents")
     query_emb = embed([query])
     scores, indices = index.search(query_emb, k)
     retrieved_docs = [documents[i] for i in indices[0]]
